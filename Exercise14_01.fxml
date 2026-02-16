@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+
+<GridPane fx:controller="Exercise14_01Controller" hgap="10.0" vgap="10.0"
+          xmlns="http://javafx.com/javafx/8.0.171" xmlns:fx="http://javafx.com/fxml/1">
+    <padding>
+        <Insets bottom="10.0" left="10.0" right="10.0" top="10.0"/>
+    </padding>
+
+    <columnConstraints>
+        <ColumnConstraints percentWidth="50.0"/>
+        <ColumnConstraints percentWidth="50.0"/>
+    </columnConstraints>
+
+    <rowConstraints>
+        <RowConstraints percentHeight="50.0"/>
+        <RowConstraints percentHeight="50.0"/>
+    </rowConstraints>
+
+    <children>
+        <ImageView fx:id="flag1View" fitHeight="140.0" fitWidth="220.0" preserveRatio="true" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+        <ImageView fx:id="flag2View" fitHeight="140.0" fitWidth="220.0" preserveRatio="true" GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+        <ImageView fx:id="flag6View" fitHeight="140.0" fitWidth="220.0" preserveRatio="true" GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+        <ImageView fx:id="flag7View" fitHeight="140.0" fitWidth="220.0" preserveRatio="true" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+    </children>
+</GridPane>
